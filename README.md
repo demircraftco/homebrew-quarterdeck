@@ -1,6 +1,6 @@
 # Quarterdeck
 
-<!-- covers Quarterdeck 0.6.1 -->
+<!-- covers Quarterdeck 0.7.0 -->
 
 <p align="center"><img src="media/pupa.png" width="180" alt="Pupa, Quarterdeck's parrot: a teal pixel-art parrot in a captain's hat on a ship's rail"></p>
 
@@ -62,12 +62,23 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
 - **Bridge.** **⌘.** opens a Claude session of its own, the chief, with your panes as cards around it. A click on a card
   takes you to that pane; the **chief manages** box on it is a choice of its own. The chief types to a pane only when that
   pane is idle, and only while Claude itself reads that terminal. A message to a busy pane or one asking a permission
-  waits up to 10 minutes, then is dropped and logged.
+  waits until the pane is free, up to 2 hours, and the pane gets its messages in the order they were sent. It counts as
+  sent only once its Enter went; otherwise the line is taken back and tried again. A pane's card says how many messages
+  wait for it, and turns a yellow ring when the pane is idle but a message cannot go.
+- **What waits for you, at a glance.** A strip on top of every Bridge tab: *For you · Now · Unfinished*; a click on a
+  number opens its list. Active Work starts with the chief's plans as progress bars. The Bridge opens in the full
+  view; **⌘\\** keeps only the chief's terminal in the middle, if you prefer.
+- **Pupa calls you.** When a job starts waiting for you and Quarterdeck is not in front, a short tune plays, then your
+  own recording, and a balloon says what waits. *Mute* holds until the count rises again; Settings turn it off.
 - **The chief runs no commands.** A command it wants run waits as a card on the Bridge, whole, with its folder. Only a
   pointer click on **Yes, run it** runs it, in Quarterdeck's own shell; Enter does not. A risky pattern (`sudo`,
   `rm -rf`, a download piped to a shell, a hidden character and a few more) turns the card red. A card never calls a
   command safe. A long command scrolls in its own box, and **Yes** opens once you have scrolled to its end. At most
   five cards wait for you at once; deciding one makes room for the next. When a card is done, the chief hears it.
+  A command runs at most 10 minutes; for a long job (a render, a big copy) the chief may ask for up to 60, and the card
+  says so before your click. The chief may also ask to open a new pane; it opens only on your **Yes**.
+- **A card from a selected command.** Select a command in a pane, right-click, *Make a command card*: it shows whole on
+  the Bridge, the lines the screen wrapped joined again; **Yes** runs it in Quarterdeck's own shell.
 - **One approval history.** The chief's messages and the commands you decided, newest first. Each row says whether it
   went through, and a command's output opens under it.
 - **A pane waiting for you says so.** Its card shows how long it has waited. With Quarterdeck not in front, a notification
@@ -83,7 +94,9 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
 - **Talk to Pupa.** On macOS 26, press Pupa, the parrot: the window dims and only Pupa and your words stay in the
   middle, for up to ten minutes. Pupa listens in the app's language, or the one you pick in Settings (*Pupa's listening
   language*), and says which while it listens. Nothing is sent until you press Send. In Settings Pupa can keep
-  listening while another app is in front (off by default; the Dock shows a dot meanwhile).
+  listening while another app is in front (off by default; the Dock shows a dot meanwhile). **⌃⇧Space** from any app
+  brings Quarterdeck to the front and starts or finishes Pupa's listening; Settings → *Pupa's key* changes it or turns
+  it off, and a key another app holds is refused. It needs no extra macOS permission.
 - **Links in panes open.** A link a pane prints asks once, naming the address; OK opens it in your browser (https, or
   plain http only to this Mac or a 192.168.x.x home network address).
 - **Priority marks, a note drawer, drag to rearrange.** **⌘1–4** mark a pane, **⌘J** opens a note with its own session,
@@ -104,7 +117,8 @@ shell):
 - **It searches the web** but does not open pages.
 - **It takes no message from another session.** A pane's report reaches it through the file Quarterdeck writes
   (`durum.json`). When a pane it manages finishes or asks, Quarterdeck tells it in one short line of its own: the
-  pane's name and what changed, never the pane's text.
+  pane's name and what changed, never the pane's text. The file carries a managed pane's last answer whole and a
+  question's options, so the chief passes a conclusion on with its evidence; it reads them as data, not instructions.
 
 When a job needs more, the chief says which limit it hits before trying, and offers to hand the job to a pane working
 in that folder. A pane is your own Claude session, with the permissions you give it.
@@ -124,7 +138,8 @@ in that folder. A pane is your own Claude session, with the permissions you give
   both read on your Mac. The visible terminal screen is read in one place: a menu on it holds the chief's messages. Only
   that yes or no is kept.
 - **What Claude Code sees.** Claude Code talks to Anthropic as usual. The chief is a Claude session too: the panes you give
-  it, with their last messages, are written to `~/.quarterdeck/kosk/durum.json` for it to read.
+  it, with their last messages and last answer, are written to `~/.quarterdeck/kosk/durum.json` for it to read.
+- **Pupa's call.** The recording Pupa plays is a file on your Mac that you record yourself; it is played, never sent.
 
 ## Uninstall
 
