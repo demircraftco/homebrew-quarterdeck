@@ -77,6 +77,8 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   five cards wait for you at once; deciding one makes room for the next. When a card is done, the chief hears it.
   A command runs at most 10 minutes; for a long job (a render, a big copy) the chief may ask for up to 60, and the card
   says so before your click. The chief may also ask to open a new pane; it opens only on your **Yes**.
+- **A pane's question on a card.** When a pane asks you a question with options, a *Click* card on the Bridge shows
+  the pane, the question and its options, and **Go to the pane**; you still tick the answer in the pane.
 - **A card from a selected command.** Select a command in a pane, right-click, *Make a command card*: it shows whole on
   the Bridge, the lines the screen wrapped joined again; **Yes** runs it in Quarterdeck's own shell.
 - **One approval history.** The chief's messages and the commands you decided, newest first. Each row says whether it
