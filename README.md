@@ -66,8 +66,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   sent only once its Enter went; otherwise the line is taken back and tried again. A pane's card says how many messages
   wait for it, and turns a yellow ring when the pane is idle but a message cannot go.
 - **What waits for you, at a glance.** A strip on top of every Bridge tab: *For you · Now · Unfinished*; a click on a
-  number opens its list. Active Work starts with the chief's plans as progress bars. The Bridge opens in the full
-  view; **⌘\\** keeps only the chief's terminal in the middle, if you prefer.
+  number opens its list. Active Work starts with the chief's plans as progress bars.
 - **Pupa calls you.** When a job starts waiting for you and Quarterdeck is not in front, a short tune plays, then your
   own recording, and a balloon says what waits. *Mute* holds until the count rises again; Settings turn it off.
 - **The chief runs no commands.** A command it wants run waits as a card on the Bridge, whole, with its folder. Only a
