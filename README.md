@@ -104,8 +104,8 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   for you, numbered, each with **Done ✓** and its pane's number. Whether you or the chief closed a request shows apart;
   only your own click counts as yours.
 - **Talk to Pupa.** On macOS 26, press Pupa, the parrot: the window dims and only Pupa and your words stay in the
-  middle, for up to ten minutes. Pupa listens in the app's language, or the one you pick in Settings (*Pupa's listening
-  language*), and says which while it listens. Nothing is sent until you press Send. In Settings Pupa can keep
+  middle, for up to ten minutes. Pupa listens in the app's language, or the one you pick in Settings (*More* → *Pupa's
+  listening language*), and says which while it listens. Nothing is sent until you press Send. In Settings Pupa can keep
   listening while another app is in front (off by default; the Dock shows a dot meanwhile). **⌃⇧Space** from any app
   brings Quarterdeck to the front and starts or finishes Pupa's listening; Settings → *Pupa's key* changes it or turns
   it off, and a key another app holds is refused. It needs no extra macOS permission.
