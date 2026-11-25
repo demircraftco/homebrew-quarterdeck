@@ -65,10 +65,9 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   waits until the pane is free, up to 2 hours, and the pane gets its messages in the order they were sent. It counts as
   sent only once its Enter went; otherwise the line is taken back and tried again. A pane's card says how many messages
   wait for it, and turns a yellow ring when the pane is idle but a message cannot go.
-- **What waits for you, at a glance.** A strip on top of every Bridge tab: *For you · Now · Unfinished*; a click on a
-  number opens its list. Active Work starts with the chief's plans as progress bars.
-
-  ![The strip's For you list: everything that waits, in one list](media/for-you.png)
+- **What waits for you, at a glance.** *Waiting for you · N* on top of the Bridge's left column; the Bridge button,
+  SENDE and Pupa's balloon say the same number. Active Work starts with the chief's plans as progress bars, then the
+  job running and what has been open for more than 7 days.
 
   ![A lighter Bridge: everything that waits for you on the left, in order: a CLICK card, a permission, the chief's command card, the chief's question](media/bridge-light.png)
 
