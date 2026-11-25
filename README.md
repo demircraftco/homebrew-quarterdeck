@@ -12,7 +12,7 @@ and step in only where you're needed. This app is that spot for your Claude Code
 Run up to six sessions side by side in one window. Each pane's border tells you how its
 session is doing, so you stop clicking through tabs to find the one that needs you.
 
-![The Bridge: the chief in the middle; on the left a pane's permission question with its whole command, and the panes; on the right the questions waiting and the approval history](media/bridge.png)
+![The Bridge: a pane's CLICK card on the left with the panes under it, the chief's terminal in the middle, the approval history on the right](media/bridge.png)
 
 ## Why
 
@@ -67,6 +67,11 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   wait for it, and turns a yellow ring when the pane is idle but a message cannot go.
 - **What waits for you, at a glance.** A strip on top of every Bridge tab: *For you · Now · Unfinished*; a click on a
   number opens its list. Active Work starts with the chief's plans as progress bars.
+
+  ![The strip's For you list: everything that waits, in one list](media/for-you.png)
+
+  ![A lighter Bridge: everything that waits for you on the left, in order: a CLICK card, a permission, the chief's command card, the chief's question](media/bridge-light.png)
+
 - **Pupa calls you.** When a job starts waiting for you and Quarterdeck is not in front, a short tune plays, then your
   own recording, and a balloon says what waits. *Mute* holds until the count rises again; Settings turn it off.
 - **The chief runs no commands.** A command it wants run waits as a card on the Bridge, whole, with its folder. Only a
@@ -76,8 +81,14 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   five cards wait for you at once; deciding one makes room for the next. When a card is done, the chief hears it.
   A command runs at most 10 minutes; for a long job (a render, a big copy) the chief may ask for up to 60, and the card
   says so before your click. The chief may also ask to open a new pane; it opens only on your **Yes**.
+
+  ![A long-job command card: up to 60 minutes](media/long-job-card.png)
+
 - **A pane's question on a card.** When a pane asks you a question with options, a *Click* card on the Bridge shows
   the pane, the question and its options, and **Go to the pane**; you still tick the answer in the pane.
+
+  ![A CLICK card: a pane's question and its options](media/click-card.png)
+
 - **A card from a selected command.** Select a command in a pane, right-click, *Make a command card*: it shows whole on
   the Bridge, the lines the screen wrapped joined again; **Yes** runs it in Quarterdeck's own shell.
 - **One approval history.** The chief's messages and the commands you decided, newest first. Each row says whether it
