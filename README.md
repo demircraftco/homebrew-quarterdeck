@@ -85,7 +85,8 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   ![A long-job command card: up to 60 minutes](media/long-job-card.png)
 
 - **A pane's question on a card.** When a pane asks you a question with options, a *Click* card on the Bridge shows
-  the pane, the question and its options, and **Go to the pane**; you still tick the answer in the pane.
+  the pane, the question and its options, and **Go to the pane**; you still tick the answer in the pane. A question the
+  chief asks in its own terminal is a *Click* card too, with **Go to the chief**.
 
   ![A CLICK card: a pane's question and its options](media/click-card.png)
 
