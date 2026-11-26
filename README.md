@@ -100,8 +100,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
 - **Questions as forms.** A Kage-e form from the chief waits as a QUESTION card among the panes and opens over the
   Bridge, in the app's language.
 - **Your requests, in one list.** When the chief keeps a list of what you asked for, Active Work shows the ones waiting
-  for you, numbered, each with **Done ✓** and its pane's number. Whether you or the chief closed a request shows apart;
-  only your own click counts as yours.
+  for you, numbered, each with its pane's number. Tell the chief a request is done and it closes it.
 - **Talk to Pupa.** On macOS 26, press Pupa, the parrot: the window dims and only Pupa and your words stay in the
   middle, for up to ten minutes. Pupa listens in the app's language, or the one you pick in Settings (*More* → *Pupa's
   listening language*), and says which while it listens. Nothing is sent until you press Send. In Settings Pupa can keep
@@ -110,8 +109,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   it off, and a key another app holds is refused. It needs no extra macOS permission.
 - **Links in panes open.** A link a pane prints asks once, naming the address; OK opens it in your browser (https, or
   plain http only to this Mac or a 192.168.x.x home network address).
-- **Priority marks, a note drawer, drag to rearrange.** **⌘1–4** mark a pane, **⌘J** opens a note with its own session,
-  and a pane moves by its title bar.
+- **Priority marks, drag to rearrange.** **⌘1–4** mark a pane, and a pane moves by its title bar.
 - **English or Turkish.** The first launch follows your system; change it in settings or View → Language.
 
 ## What the chief can and can't do
