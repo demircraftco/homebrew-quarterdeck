@@ -99,7 +99,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   as a card: the pane, the tool, the whole command or the file. Yes counts only from a pointer click and answers that
   very question; the pane still asks in its terminal, and whichever you answer first decides.
 - **Questions as forms.** A Kage-e form from the chief waits as a QUESTION card among the panes and opens over the
-  Bridge, in the app's language.
+  Bridge, in the app's language; a plain one in a small card, one question at a time.
 - **Your requests, in one list.** When the chief keeps a list of what you asked for, Active Work shows the ones waiting
   for you, numbered, each with its pane's number. Tell the chief a request is done and it closes it.
 - **Talk to Pupa.** On macOS 26, press Pupa, the parrot: the window dims and only Pupa and your words stay in the
