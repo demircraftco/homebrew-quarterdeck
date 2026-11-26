@@ -60,11 +60,14 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   helps.
 - **Panes come back.** Quit and reopen: the panes return in order and Claude panes resume their session.
 - **Bridge.** **⌘.** opens a Claude session of its own, the chief, with your panes as cards around it. A click on a card
-  takes you to that pane; the **chief manages** box on it is a choice of its own. The chief types to a pane only when that
+  takes you to that pane; the **chief manages** box on it is a choice of its own. Every message the chief writes to a
+  pane first waits for you on one OUTGOING card, one line each: only the lines you tick go, when you click **Send**; you
+  can correct a line or not send it, and the chief is told. After Send, the chief's message goes to a pane only when that
   pane is idle, and only while Claude itself reads that terminal. A message to a busy pane or one asking a permission
-  waits until the pane is free, up to 2 hours, and the pane gets its messages in the order they were sent. It counts as
-  sent only once its Enter went; otherwise the line is taken back and tried again. A pane's card says how many messages
-  wait for it, and turns a yellow ring when the pane is idle but a message cannot go.
+  waits until the pane is free, with no time limit, and the pane gets its messages in the order they were sent. It counts
+  as sent only once its Enter went; otherwise the line is taken back and tried again. A pane's card says how many
+  messages wait for it, and turns a yellow ring when the pane is idle but a message cannot go. After a restart or a
+  sleep nothing goes by itself: the waiting messages are held on the pane's card, and **Send** or **Delete** decides.
 - **What waits for you, at a glance.** *Waiting for you · N* on top of the Bridge's left column; the Bridge button,
   SENDE and Pupa's balloon say the same number. Active Work starts with the chief's plans as progress bars, then the
   job running and what has been open for more than 7 days.
@@ -120,12 +123,14 @@ The chief writes to every pane you give it. A web page or a file can slip an ins
 instruction must not spread to all your panes. So the chief starts with its hands tied (`claude --restricted`, with no
 shell):
 
-- **It reads** its own folder, the folders of the panes it manages, and Claude Code's session logs. Your Desktop,
+- **It reads** its own folder, the folders of the panes it manages, and Claude Code's session logs. In Settings, under
+  More, you can let it read your skills and folders you choose. Your Desktop,
   Movies, `/tmp` or another project are closed to it unless they sit inside the folder of a pane it manages. Your home
   folder itself is never given to it: the folder of a pane started there stays closed, while panes in folders inside
   it are read. When you choose another pane later, the chief reads that pane's folder once it starts again.
 - **It runs no command.** It asks with a card, and only your click runs the command.
-- **It searches the web** but does not open pages.
+- **It changes no file outside its own folder,** with or without a permission click.
+- **It searches the web** but does not open pages; while your skills or chosen folders are open to it, it does not search.
 - **It takes no message from another session.** A pane's report reaches it through the file Quarterdeck writes
   (`durum.json`). When a pane it manages finishes or asks, Quarterdeck tells it in one short line of its own: the
   pane's name and what changed, never the pane's text. The file carries a managed pane's last answer whole and a
