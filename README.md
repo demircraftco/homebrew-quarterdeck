@@ -72,7 +72,8 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   ![A lighter Bridge: everything that waits for you on the left, in order: a CLICK card, a permission, the chief's command card, the chief's question](media/bridge-light.png)
 
 - **Pupa calls you.** When a job starts waiting for you and Quarterdeck is not in front, a short tune plays, then your
-  own recording, and a balloon says what waits. *Mute* holds until the count rises again; Settings turn it off.
+  own recording, and a balloon says "Hey captain" and what waits. *Mute* holds until the count rises again. It starts
+  off: turn it on in Settings.
 - **The chief runs no commands.** A command it wants run waits as a card on the Bridge, whole, with its folder. Only a
   pointer click on **Yes, run it** runs it, in Quarterdeck's own shell; Enter does not. A risky pattern (`sudo`,
   `rm -rf`, a download piped to a shell, a hidden character and a few more) turns the card red. A card never calls a
