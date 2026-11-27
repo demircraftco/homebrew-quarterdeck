@@ -65,9 +65,10 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   can correct a line or not send it, and the chief is told. After Send, the chief's message goes to a pane only when that
   pane is idle, and only while Claude itself reads that terminal. A message to a busy pane or one asking a permission
   waits until the pane is free, with no time limit, and the pane gets its messages in the order they were sent. It counts
-  as sent only once its Enter went; otherwise the line is taken back and tried again. A pane's card says how many
-  messages wait for it, and turns a yellow ring when the pane is idle but a message cannot go. After a restart or a
-  sleep nothing goes by itself: the waiting messages are held on the pane's card, and **Send** or **Delete** decides.
+  as sent only once its Enter went; otherwise the line is taken back and tried again. A pane's details say how many
+  messages wait for it, and its card turns a yellow ring when the pane is idle but a message cannot go. After a restart
+  or a sleep nothing goes by itself: the waiting messages are held on the pane's card, its row says *waiting for you*,
+  and **Send** or **Delete** decides.
 - **What waits for you, at a glance.** *Waiting for you · N* on top of the Bridge's left column; the Bridge button,
   SENDE and Pupa's balloon say the same number. Active Work starts with the chief's plans as progress bars, then the
   job running and what has been open for more than 7 days.
@@ -97,7 +98,10 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   the Bridge, the lines the screen wrapped joined again; **Yes** runs it in Quarterdeck's own shell.
 - **One approval history.** The chief's messages and the commands you decided, newest first. Each row says whether it
   went through, and a command's output opens under it.
-- **A pane waiting for you says so.** Its card shows how long it has waited. With Quarterdeck not in front, a notification
+- **A pane's row says only *waiting for you* or *done*.** Waiting, with how long; done until you come back to the
+  pane or open its row, and two or more done panes first as one row (*3 done: web, api, docs*), opened one by one.
+  Never *running*.
+  With Quarterdeck not in front, a notification
   comes after 45 seconds and once more 10 minutes later, and the Dock counts the waiting panes.
 - **A pane's permission question, on the Bridge.** When a pane's Claude asks for permission, the question also waits
   as a card: the pane, the tool, the whole command or the file. Yes counts only from a pointer click and answers that
