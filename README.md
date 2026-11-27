@@ -75,9 +75,11 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
 
   ![A lighter Bridge: everything that waits for you on the left, in order: a CLICK card, a permission, the chief's command card, the chief's question](media/bridge-light.png)
 
-- **Pupa calls you.** When a job starts waiting for you and Quarterdeck is not in front, a short tune plays, then your
-  own recording, and a balloon says "Hey captain" and what waits. *Mute* holds until the count rises again. It starts
-  off: turn it on in Settings.
+- **Pupa lets you know.** Off until you turn on Settings → *Pupa calls you* → *Let me know*. When something has
+  waited for you 15, 30 or 45 minutes (you choose) and Quarterdeck is not in front, Pupa shows in the screen's top
+  left corner, with no flight, and says "Captain, your turn" with the count; a short tune plays, then your own
+  recording. Click Pupa and Quarterdeck comes to the front. The Dock shows no count and no macOS notification comes:
+  only Pupa reaches you.
 - **The chief runs no commands.** A command it wants run waits as a card on the Bridge, whole, with its folder. Only a
   pointer click on **Yes, run it** runs it, in Quarterdeck's own shell; Enter does not. A risky pattern (`sudo`,
   `rm -rf`, a download piped to a shell, a hidden character and a few more) turns the card red. A card never calls a
@@ -101,8 +103,6 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
 - **A pane's row says only *waiting for you* or *done*.** Waiting, with how long; done until you come back to the
   pane or open its row, and two or more done panes first as one row (*3 done: web, api, docs*), opened one by one.
   Never *running*.
-  With Quarterdeck not in front, a notification
-  comes after 45 seconds and once more 10 minutes later, and the Dock counts the waiting panes.
 - **A pane's permission question, on the Bridge.** When a pane's Claude asks for permission, the question also waits
   as a card: the pane, the tool, the whole command or the file. Yes counts only from a pointer click and answers that
   very question; the pane still asks in its terminal, and whichever you answer first decides.
@@ -148,8 +148,8 @@ in that folder. A pane is your own Claude session, with the permissions you give
 - **No telemetry.** There is no analytics or usage reporting in the app.
 - **One request of its own.** Quarterdeck asks GitHub for the latest release's version, link and notes. GitHub sees a plain
   web request. **Update** runs `brew upgrade --cask quarterdeck`, and only when you click it.
-- **Notifications.** A waiting pane's notification names the pane's folder, never the command it waits on: that could
-  hold a key.
+- **Pupa's corner.** Pupa shows in a window of its own that runs no script, has nothing to type in and takes only
+  your click, which brings Quarterdeck to the front. It shows the app's own words and a count, never what a pane wrote.
 - **Microphone.** Used only while you talk to Pupa, after macOS asks your permission. It stops when you press Pupa
   again, close the Bridge or quit, and when another app comes in front unless you turned on listening in the background.
   Apple's on-device dictation turns speech into text (macOS may download its speech model first), and the audio is not
