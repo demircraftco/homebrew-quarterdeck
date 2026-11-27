@@ -70,8 +70,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   or a sleep nothing goes by itself: the waiting messages are held on the pane's card, its row says *waiting for you*,
   and **Send** or **Delete** decides.
 - **What waits for you, at a glance.** One line on top of the Bridge's left column, *3 done · 1 waiting for you*:
-  the panes done that you have not looked at, and the number on the Bridge button; with none, *nothing waiting*. Active Work starts with the chief's plans as progress bars, then the
-  job running and what has been open for more than 7 days.
+  the panes done that you have not looked at, and the number on the Bridge button; with none, *nothing waiting*.
 
   ![A lighter Bridge: everything that waits for you on the left, in order: a CLICK card, a permission, the chief's command card, the chief's question](media/bridge-light.png)
 
@@ -108,8 +107,9 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   very question; the pane still asks in its terminal, and whichever you answer first decides.
 - **Questions as forms.** A Kage-e form from the chief waits as a QUESTION card among the panes and opens over the
   Bridge, in the app's language; a plain one in a small card, one question at a time.
-- **Your requests, in one list.** When the chief keeps a list of what you asked for, Active Work shows the ones waiting
-  for you, numbered, each with its pane's number. Tell the chief a request is done and it closes it.
+- **The chief keeps the lists.** The chief keeps its job list and what you asked for in its own folder; what waits for
+  you there counts in the number on the Bridge button. Ask the chief what is open; tell it a request is done and it
+  closes it.
 - **Talk to Pupa.** On macOS 26, press Pupa, the parrot: the window dims and only Pupa and your words stay in the
   middle, for up to ten minutes. Pupa listens in the app's language, or the one you pick in Settings (*More* → *Pupa's
   listening language*), and says which while it listens. Nothing is sent until you press Send. In Settings Pupa can keep
