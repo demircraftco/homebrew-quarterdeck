@@ -151,8 +151,10 @@ in that folder. A pane is your own Claude session, with the permissions you give
   Apple's on-device dictation turns speech into text (macOS may download its speech model first), and the audio is not
   saved.
 - **Your sessions.** State comes from `~/.claude/sessions/<pid>.json`, and the context weight from the session's transcript,
-  both read on your Mac. The visible terminal screen is read in one place: a menu on it holds the chief's messages. Only
-  that yes or no is kept.
+  both read on your Mac. The visible terminal screen is read in two places. A menu on it holds the chief's messages. And
+  the chief reads the last rows of a pane it manages, only while Claude itself is in front there, in `durum.json`, which
+  only you can read. A screen showing a password or code prompt, or a key of a known shape, is not sent; the filter does
+  not know every shape.
 - **What Claude Code sees.** Claude Code talks to Anthropic as usual. The chief is a Claude session too: the panes you give
   it, with their last messages and last answer, are written to `~/.quarterdeck/kosk/durum.json` for it to read.
 - **Pupa's call.** The recording Pupa plays is a file on your Mac that you record yourself; it is played, never sent.
