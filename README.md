@@ -71,6 +71,8 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   and **Send** or **Delete** decides.
 - **What waits for you, at a glance.** One line on top of the Bridge's left column, *3 done · 1 waiting for you*:
   the panes done that you have not looked at, and the number on the Bridge button; with none, *nothing waiting*.
+  Click the waiting part and it lists what waits: the decisions first, each taking you to where you answer it, then
+  your jobs, listed only.
 
   ![A lighter Bridge: everything that waits for you on the left, in order: a CLICK card, a permission, the chief's command card, the chief's question](media/bridge-light.png)
 
