@@ -1,6 +1,6 @@
 cask "quarterdeck" do
-  version "0.6.1"
-  sha256 "04612ce14fb1022688957a049afa41562f478b38a83e2aa4eb33d1cdb4595343"
+  version "0.7.0"
+  sha256 "eced9921c1ef847b4e1064d60b5449c0fd55e87f2b081de123a7048df111db97"
 
   url "https://github.com/demircraftco/homebrew-quarterdeck/releases/download/v#{version}/Quarterdeck-#{version}-arm64-mac.zip"
   name "Quarterdeck"
