@@ -12,7 +12,7 @@ and step in only where you're needed. This app is that spot for your Claude Code
 Run up to six sessions side by side in one window. Each pane's border tells you how its
 session is doing, so you stop clicking through tabs to find the one that needs you.
 
-![The Bridge: a pane's CLICK card on the left with the panes under it, the chief's terminal in the middle, the approval history on the right](media/bridge.png)
+![The Bridge: the panes on the left, a pane's CLICK card under its own row, the chief's terminal in the middle, the approval history on the right](media/bridge.png)
 
 ## Why
 
@@ -74,7 +74,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   Click the waiting part and it lists what waits: the decisions first, each taking you to where you answer it, then
   your jobs, listed only.
 
-  ![A lighter Bridge: everything that waits for you on the left, in order: a CLICK card, a permission, the chief's command card, the chief's question](media/bridge-light.png)
+  ![A lighter Bridge: everything that waits for you on the left, in order: a permission, the chief's command card, the chief's question, and at the bottom a pane's CLICK card under its own row](media/bridge-light.png)
 
 - **Pupa lets you know.** Off until you turn on Settings → *Pupa calls you* → *Let me know*. When something has
   waited for you 15, 30 or 45 minutes (you choose) and Quarterdeck is not in front, Pupa shows in the screen's top
