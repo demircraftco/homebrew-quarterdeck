@@ -101,7 +101,8 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   the Bridge, the lines the screen wrapped joined again; **Yes** runs it in Quarterdeck's own shell.
 - **One approval history.** The chief's messages and the commands you decided, newest first. Each row says whether it
   went through, and a command's output opens under it.
-- **A pane's row says only *waiting for you* or *done*.** Waiting, with how long; done until you come back to the
+- **A pane's row says only *waiting for you* or *done*.** Waiting, with how long (a permission also says
+  *PERMISSION*, so the red dot is not the only sign); done until you come back to the
   pane or open its row, and two or more done panes first as one row (*3 done: web, api, docs*), opened one by one.
   Never *running*.
 - **A pane's permission question, on the Bridge.** When a pane's Claude asks for permission, the question also waits
