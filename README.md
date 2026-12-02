@@ -125,7 +125,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   marked *your note*, and goes to the pane only when you press Send.
 - **A new pane in its own git copy** (off until Settings → *A new pane gets its own git copy*): in a git repository a new
   pane opens in its own worktree and branch beside it, the branch in grey on the pane. Closing the pane removes the copy
-  only when nothing in it changed; the branch stays.
+  only when nothing in it changed; the branch stays. A pane an OPEN PANE card opens stays in the folder the card showed.
 - **Priority marks, drag to rearrange.** **⌘1–4** mark a pane, and a pane moves by its title bar.
 - **English or Turkish.** The first launch follows your system; change it in settings or View → Language.
 - **The chief can send a Claude Code command to a pane.** A line that starts with `/`, such as `/reload-plugins` or
