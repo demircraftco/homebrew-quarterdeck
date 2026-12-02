@@ -120,6 +120,12 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   it off, and a key another app holds is refused. It needs no extra macOS permission.
 - **Links in panes open.** A link a pane prints asks once, naming the address; OK opens it in your browser (https, or
   plain http only to this Mac or a 192.168.x.x home network address).
+- **A pane's changes** (off until Settings → *Show a pane's changes*): a plain *Changes* word on each pane shows the git
+  diff of its folder beside the terminal, with no count anywhere. A note on a changed line waits on the OUTGOING card,
+  marked *your note*, and goes to the pane only when you press Send.
+- **A new pane in its own git copy** (off until Settings → *A new pane gets its own git copy*): in a git repository a new
+  pane opens in its own worktree and branch beside it, the branch in grey on the pane. Closing the pane removes the copy
+  only when nothing in it changed; the branch stays.
 - **Priority marks, drag to rearrange.** **⌘1–4** mark a pane, and a pane moves by its title bar.
 - **English or Turkish.** The first launch follows your system; change it in settings or View → Language.
 - **The chief can send a Claude Code command to a pane.** A line that starts with `/`, such as `/reload-plugins` or
@@ -154,6 +160,10 @@ in that folder. A pane is your own Claude session, with the permissions you give
 ## Privacy
 
 - **No telemetry.** There is no analytics or usage reporting in the app.
+- **git, only when you turn it on.** With *Show a pane's changes* on, Quarterdeck runs `git diff` in a pane's folder when
+  you open its changes; with *A new pane gets its own git copy* on, `git worktree add` and, on close, `git worktree
+  remove` for a copy it made. Nothing a repository configures runs through them: no external diff, no hooks, no
+  filters (git-lfs files stay pointers in a copy).
 - **One request of its own.** Quarterdeck asks GitHub for the latest release's version, link and notes. GitHub sees a plain
   web request. **Update** runs `brew upgrade --cask quarterdeck`, and only when you click it.
 - **Pupa's corner.** Pupa shows in a window of its own that runs no script, has nothing to type in and takes only
