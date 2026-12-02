@@ -1,6 +1,6 @@
 # Quarterdeck
 
-<!-- covers Quarterdeck 0.7.0 -->
+<!-- covers Quarterdeck 0.7.1 -->
 
 <p align="center"><img src="media/pupa.png" width="180" alt="Pupa, Quarterdeck's parrot: a teal pixel-art parrot in a captain's hat on a ship's rail"></p>
 
@@ -97,8 +97,6 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
 
   ![A CLICK card: a pane's question and its options](media/click-card.png)
 
-- **A card from a selected command.** Select a command in a pane, right-click, *Make a command card*: it shows whole on
-  the Bridge, the lines the screen wrapped joined again; **Yes** runs it in Quarterdeck's own shell.
 - **One approval history.** The chief's messages and the commands you decided, newest first. Each row says whether it
   went through, and a command's output opens under it.
 - **A pane's row says only *waiting for you* or *done*.** Waiting, with how long (a permission also says
