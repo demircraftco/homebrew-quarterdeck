@@ -155,7 +155,8 @@ in that folder. A pane is your own Claude session, with the permissions you give
 - **No telemetry.** There is no analytics or usage reporting in the app.
 - **git, only when you turn it on.** With *Show a pane's changes* on, Quarterdeck runs `git diff` in a pane's folder when
   you open its changes; with *A new pane gets its own git copy* on, `git worktree add` and, on close, `git worktree
-  remove` for a copy it made. Nothing a repository configures runs through them: no external diff, no hooks.
+  remove` for a copy it made. Nothing a repository configures runs through them: no external diff, no hooks, no
+  filters (git-lfs files stay pointers in a copy).
 - **One request of its own.** Quarterdeck asks GitHub for the latest release's version, link and notes. GitHub sees a plain
   web request. **Update** runs `brew upgrade --cask quarterdeck`, and only when you click it.
 - **Pupa's corner.** Pupa shows in a window of its own that runs no script, has nothing to type in and takes only
