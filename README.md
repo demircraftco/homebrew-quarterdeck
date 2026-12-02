@@ -126,7 +126,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   `/compact`, waits on the OUTGOING card marked *command* and is typed into the pane only when you send it. A line
   that starts with `!` (Claude Code's shell mode) or `#` is still never sent.
 - **Open an issue from the app.** Settings → *Open an issue* opens a new issue on GitHub in your browser, with the
-  Quarterdeck and macOS versions, the language and the view already filled in. Nothing else goes in it, and nothing is
+  Quarterdeck and macOS versions, the Mac's chip, the language and the view already filled in. Nothing else goes in it, and nothing is
   sent until you send it there.
 
 ## What the chief can and can't do
