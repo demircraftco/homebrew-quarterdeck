@@ -62,7 +62,8 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
 - **Bridge.** **⌘.** opens a Claude session of its own, the chief, with your panes as cards around it. A click on a card
   takes you to that pane; the **chief manages** box on it is a choice of its own. Every message the chief writes to a
   pane first waits for you on one OUTGOING card, one line each: only the lines you tick go, when you click **Send**; you
-  can correct a line or not send it, and the chief is told. After Send, the chief's message goes to a pane only when that
+  can correct a line or not send it, and the chief is told. A `/` command goes the same way, marked *command* on the card;
+  what it does depends on that pane's own commands. After Send, the chief's message goes to a pane only when that
   pane is idle, and only while Claude itself reads that terminal. A message to a busy pane or one asking a permission
   waits until the pane is free, with no time limit, and the pane gets its messages in the order they were sent. It counts
   as sent only once its Enter went; otherwise the line is taken back and tried again. A pane's details say how many
@@ -121,6 +122,12 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   plain http only to this Mac or a 192.168.x.x home network address).
 - **Priority marks, drag to rearrange.** **⌘1–4** mark a pane, and a pane moves by its title bar.
 - **English or Turkish.** The first launch follows your system; change it in settings or View → Language.
+- **The chief can send a Claude Code command to a pane.** A line that starts with `/`, such as `/reload-plugins` or
+  `/compact`, waits on the OUTGOING card marked *command* and is typed into the pane only when you send it. A line
+  that starts with `!` (Claude Code's shell mode) or `#` is still never sent.
+- **Open an issue from the app.** Settings → *Open an issue* opens a new issue on GitHub in your browser, with the
+  Quarterdeck and macOS versions, the language and the view already filled in. Nothing else goes in it, and nothing is
+  sent until you send it there.
 
 ## What the chief can and can't do
 
