@@ -60,7 +60,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   helps.
 - **Panes come back.** Quit and reopen: the panes return in order and Claude panes resume their session.
 - **Your names for panes.** Double-click a pane's title to name it; the name stays across a restart, with the
-  chief's title for the pane's work in grey beside it. (0.7.2, draft)
+  chief's title for the pane's work in grey beside it. (0.7.2)
 - **Bridge.** **⌘.** opens a Claude session of its own, the chief, with your panes as cards around it. A click on a card
   takes you to that pane; the **chief manages** box on it is a choice of its own. Every message the chief writes to a
   pane first waits for you on one OUTGOING card, one line each: only the lines you tick go, when you click **Send**; you
@@ -77,7 +77,7 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   Click the waiting part and it lists what waits: the decisions first, each taking you to where you answer it, then
   your jobs, listed only.
   Your jobs and your requests to the chief are one list: only what waits for you now is counted, rows untouched for
-  three days fold into a grey *old* group, and **Seen, close** on a row takes it out and tells the chief. (0.7.2, draft)
+  three days fold into a grey *old* group, and **Seen, close** on a row takes it out and tells the chief. (0.7.2)
 
   ![A lighter Bridge: everything that waits for you on the left, in order: a permission, the chief's command card, the chief's question, and at the bottom a pane's CLICK card under its own row](media/bridge-light.png)
 
