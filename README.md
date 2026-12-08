@@ -1,6 +1,6 @@
 # Quarterdeck
 
-<!-- covers Quarterdeck 0.7.2 -->
+<!-- covers Quarterdeck 0.7.3 -->
 
 <p align="center"><img src="media/pupa.png" width="180" alt="Pupa, Quarterdeck's parrot: a teal pixel-art parrot in a captain's hat on a ship's rail"></p>
 
@@ -92,7 +92,13 @@ The first time you open the Bridge, Claude Code asks whether you trust the chief
   command safe. A long command scrolls in its own box, and **Yes** opens once you have scrolled to its end. At most
   five cards wait for you at once; deciding one makes room for the next. When a card is done, the chief hears it.
   A command runs at most 10 minutes; for a long job (a render, a big copy) the chief may ask for up to 60, and the card
-  says so before your click. The chief may also ask to open a new pane; it opens only on your **Yes**.
+  says so before your click. The chief may also ask to open a new pane; it opens only on your **Yes**. A request it
+  turns down tells the chief why and how long to wait. (0.7.3, draft)
+- **A folder the chief cannot read.** It asks with a *FOLDER* card showing the path and its reason; *Choose folder…*
+  opens macOS's own folder dialog, and only the folder you pick is added. Your home folder, the folders above it and
+  its hidden folders are refused. The chief reads the folder once it starts again. (0.7.3, draft)
+- **A turn cut off by sleep.** A pane that was working when the Mac slept gets a grey *cut off by sleep · time* line
+  under its card, and the chief hears its name; Quarterdeck types nothing into the pane by itself. (0.7.3, draft)
 
   ![A long-job command card: up to 60 minutes](media/long-job-card.png)
 
@@ -146,13 +152,19 @@ instruction must not spread to all your panes. So the chief starts with its hand
 shell):
 
 - **It reads** its own folder, the folders of the panes it manages, and Claude Code's session logs. In Settings, under
-  More, you can let it read your skills and folders you choose. Your Desktop,
+  More, you can let it read folders you choose. Of your skills it sees only each one's name and short description.
+  Under *What the chief may read*, each off at first, you can let it read the issues and pull requests of your panes'
+  GitHub repositories (through your own `gh`, read commands only) and your team's tool servers (MCP: read tools only,
+  and Claude Code asks you before each call). (0.7.3, draft) Your Desktop,
   Movies, `/tmp` or another project are closed to it unless they sit inside the folder of a pane it manages. Your home
   folder itself is never given to it: the folder of a pane started there stays closed, while panes in folders inside
   it are read. When you choose another pane later, the chief reads that pane's folder once it starts again.
-- **It runs no command.** It asks with a card, and only your click runs the command.
+- **It runs no command.** It asks with a card, and only your click runs the command. It writes its job list through
+  its door, under the lock the panes use. (0.7.3, draft)
 - **It changes no file outside its own folder,** with or without a permission click.
-- **It searches the web** but does not open pages; while your skills or chosen folders are open to it, it does not search.
+- **It searches the web** but does not open pages. Every query first passes Quarterdeck's query guard, which stops one
+  that looks like inside information or repeats what the chief read; every query, gone or stopped, is listed on the
+  Bridge. The guard cannot catch something retold in other words. (0.7.3, draft)
 - **It takes no message from another session.** A pane's report reaches it through the file Quarterdeck writes
   (`durum.json`). When a pane it manages finishes or asks, Quarterdeck tells it in one short line of its own: the
   pane's name and what changed, never the pane's text. The file carries a managed pane's last answer whole and a
